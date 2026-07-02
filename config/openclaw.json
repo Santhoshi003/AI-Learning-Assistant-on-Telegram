@@ -1,0 +1,22 @@
+{
+  "model": {
+    "provider": "ollama",
+    "name": "llama3:8b"
+  },
+  "web": {
+    "search": {
+      "provider": "duckduckgo"
+    }
+  },
+  "plugins": {
+    "entries": {
+      "telegram": {
+        "enabled": true,
+        "package": "@openclaw/plugin-telegram",
+        "config": {
+          "botToken": "YOUR_TELEGRAM_BOT_TOKEN"
+        }
+      }
+    }
+  }
+}
